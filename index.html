@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema do CD para Windows</title>
+<meta name="description" content="Sistema de controle do centro de distribuição: estoque, compras, contagem, pedidos das lojas e patrimônio, rodando no seu próprio computador.">
+<style>
+  :root { --lime:#c8f135; --ink:#16202a; --mut:#5b6773; --bg:#f4f6f8; --card:#fff; --line:#e3e7ea; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  a { color:inherit; }
+  .topo { background:var(--ink); color:#fff; }
+  .topo div { max-width:960px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; gap:12px; }
+  .logo { width:34px; height:34px; border-radius:9px; background:var(--lime); color:var(--ink); display:grid; place-items:center; font-weight:700; font-size:14px; }
+  main { max-width:960px; margin:0 auto; padding:0 20px 56px; }
+  .hero { padding:56px 0 32px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.12; margin:0 0 14px; letter-spacing:-.02em; }
+  .hero p { font-size:19px; color:var(--mut); max-width:640px; margin:0 0 26px; }
+  .baixar { display:inline-flex; align-items:center; gap:10px; background:var(--lime); color:var(--ink); font-weight:700; font-size:18px; padding:15px 26px; border-radius:14px; text-decoration:none; border:2px solid var(--ink); }
+  .baixar:hover { background:#d6fa5a; }
+  .meta { color:var(--mut); font-size:14px; margin-top:12px; }
+  h2 { font-size:24px; margin:44px 0 14px; letter-spacing:-.01em; }
+  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+  .card h3 { margin:0 0 6px; font-size:17px; }
+  .card p { margin:0; color:var(--mut); font-size:15px; }
+  .passo { display:flex; gap:14px; align-items:flex-start; padding:14px 0; border-top:1px solid var(--line); }
+  .passo:first-of-type { border-top:0; }
+  .n { flex:none; width:32px; height:32px; border-radius:50%; background:var(--ink); color:var(--lime); display:grid; place-items:center; font-weight:700; }
+  .passo b { display:block; }
+  .passo span { color:var(--mut); font-size:15px; }
+  .aviso { background:#fff8e1; border:1px solid #f1dd9a; border-radius:14px; padding:16px 20px; }
+  .aviso b { color:#6a4b00; }
+  code { background:#eceff1; border-radius:6px; padding:2px 6px; font-size:14px; word-break:break-all; }
+  footer { max-width:960px; margin:0 auto; padding:0 20px 40px; color:var(--mut); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="topo"><div><span class="logo">CD</span><b>Sistema do CD</b></div></div>
+<main>
+  <section class="hero">
+    <h1>O controle do seu centro de distribuição, no seu computador.</h1>
+    <p>Estoque, compras, contagem do depósito, pedidos das lojas e patrimônio, em painéis simples. Instala em poucos cliques e os dados ficam no seu PC.</p>
+    <a class="baixar" href="https://github.com/enzogomessz/sistema-cd-download/releases/latest/download/Instalar-SistemaCD.exe" id="baixar">Baixar para Windows</a>
+    <div class="meta">Versão 1.0.0 · 29 MB · testado no Windows 11 · 21 de dezembro de 2026</div>
+  </section>
+
+  <h2>O que vem nele</h2>
+  <div class="grade">
+    <div class="card"><h3>Painel do CD</h3><p>Estoque, contagem geral, endereços das peças, recebimento de compras, envios e pedidos das lojas.</p></div>
+    <div class="card"><h3>Painel de Compras</h3><p>Sugestão de compra, pedidos, importação de planilhas, fornecedores e custo pago.</p></div>
+    <div class="card"><h3>Controle central</h3><p>Visão do dono e do gerente: números, alertas, decisões e aprovações.</p></div>
+    <div class="card"><h3>Painel do sistema</h3><p>Usuários, backups com restauração pela tela, alertas de saúde e patrimônio.</p></div>
+  </div>
+
+  <h2>Como instalar</h2>
+  <div class="card">
+    <div class="passo"><span class="n">1</span><div><b>Baixe e abra o instalador</b><span>Clique em "Baixar para Windows" e abra o arquivo <code>Instalar-SistemaCD.exe</code>.</span></div></div>
+    <div class="passo"><span class="n">2</span><div><b>Escolha a senha do administrador</b><span>Informe um e-mail e uma senha de 10 caracteres ou mais. Eles são só seus: ficam neste computador.</span></div></div>
+    <div class="passo"><span class="n">3</span><div><b>Pronto</b><span>O sistema liga sozinho e abre numa janela própria. Para atualizar no futuro, rode o instalador novo por cima: os seus dados são mantidos.</span></div></div>
+  </div>
+
+  <h2>Se o Windows mostrar um aviso</h2>
+  <div class="aviso">
+    <b>"O Windows protegeu o computador".</b> O instalador ainda não tem assinatura digital, então o Windows pede confirmação. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Confira antes que o arquivo é o original comparando o código abaixo.
+  </div>
+
+  <h2>Confira o arquivo</h2>
+  <div class="card">
+    <p style="margin:0 0 8px;color:var(--mut)">Código SHA-256 do instalador (no PowerShell: <code>Get-FileHash Instalar-SistemaCD.exe</code>):</p>
+    <code>93a4b0515258a76f7a85fb63c458eb7efc9abd9e9ee39f8c639f651daf23c11b</code>
+  </div>
+
+  <h2>Seus dados</h2>
+  <div class="card"><p style="margin:0;color:var(--mut)">O banco de dados, os usuários e os backups ficam numa pasta do seu computador. Desinstalar mantém os dados, a menos que você peça para apagar. O instalador não envia nada para a internet.</p></div>
+</main>
+<footer>Sistema do CD · versão 1.0.0</footer>
+</body>
+</html>
